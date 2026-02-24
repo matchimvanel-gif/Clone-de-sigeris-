@@ -1,0 +1,743 @@
+/* max-width 480px phone */
+/* max width 768px tablette */
+/* max-width 1024px laptop */
+/* max width 1200px grand ecran */
+*{
+    font-family: sans-serif;
+    line-height: 1.15;
+    color: black;
+    margin: 0px;
+    padding: 0px;
+    line-height: 1.5;
+    width: auto;
+    height: auto;
+    text-decoration: none;
+    box-sizing: border-box;
+    
+}
+body{
+    border: 2px inset black;
+}
+:root{
+    --textdecoration:none;
+    --background:white;
+    --sizebutton:17px;
+}
+            /*ecran de plus de 1000px*/
+ /* debut entete de la page */
+@media(min-width:900px){
+    nav{
+        display: grid;
+        grid-template-columns: repeat(6,0.1fr);
+        align-items: center;
+        gap: 30px;
+    }
+    nav a{
+        text-decoration: var(--background);
+        font-size: 12px;
+        text-align: center;
+    }
+    nav a:hover{
+        color:rgba(108, 161, 28, 0.897) ;
+    }
+    /* pour les icones de l'entete */
+    #tete{
+        margin-top: 20px;
+        text-align: right;
+    }
+    .tete{
+        border: 1px solid rgba(128, 128, 128, 0.258);
+        border-radius: 50%;
+        height: 40px;
+        width: 40px;
+        text-align: center;
+        align-items: center;
+        padding: 6px;
+        transition: 0.3s;
+    }
+    .tete:hover{
+        background-color:rgba(108, 161, 28, 0.897);
+    }
+    #lo{
+        color: rgb(106, 105, 105);
+    }
+    /* couleur des icones aux survolement */
+    #lo:hover{
+        color: aliceblue;
+    }
+    .menu_hamburger{
+        display: none;
+    }
+    .button img{
+        width: 20%;    
+    }
+    header{
+        display: grid;
+        grid-template-columns: 45% 40% 150px;
+        gap: 0px;
+        border: 1px solid black;
+        height: auto;
+        margin-bottom: 0px;
+    }
+    header img{
+        width: 100px;
+    }
+}
+
+/* Fin icone lien*/
+/* entete pour tablette */
+@media(max-width:900px) and (min-width:600px){
+    /* logos sigeris */
+    header{
+        background-color: black;
+        height: auto;
+        position:relative;
+        /* permet au header de ne pls etre en lien avec son conteneur*/
+        width: 100%;
+    }
+    /* pour les icone de facebook de l'entete je met les 6 images les unes a cote des autres ensuite je met 3 d'entre eux en en absolute et je regle comme chacun des 3 seros aux dessu de l'autre et je met ce qui est aux dessus en opacity 0 pour qu'il disparaisse en etant toujour present avant de metre un hover sur ces image qui vas dire que lorsqu'on survole l'image l'opacity de celui qui est en bas tombe a 0 et celui quu est en haut tombe a 1 */
+    .logos{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    header img{
+        width: 70px;
+    }
+    /* menu de l'entete */
+    nav a{
+        display: none;
+    }
+    /* java script pour la balise nav: menu humberger */
+    nav.mobile-menu a{
+        display:block;
+        margin-top:20px;
+    }
+    nav.mobile-menu{
+        margin-top: 298px;
+        transition: linear 0.5s;
+    }
+    nav{
+        background-color: black;
+        width: 100%;
+        position: absolute;
+        height: auto;
+        margin-top:0px;
+    }
+    nav a{
+        color: rgb(175, 129, 42);
+        text-decoration: var(--background);
+        font-size: 12px;
+        text-align: center;
+        justify-content: center;
+        font-weight: bold;
+        
+    }
+    /* pour les icones de l'entete */
+    #tete{
+        position: absolute;
+        width:50%;
+        margin-left: 30%;
+    }
+    .tete{
+        border: 1px solid rgba(235, 220, 220, 0.838);
+        border-radius: 100%;
+        height: 30px;
+        width: 40px;
+        margin-left: 10%;
+        margin-right: 10px;
+        text-align: center;
+        align-items: center;
+        padding: 7px;
+    }
+    /* couleur des icones */
+    #lo{
+        color: chocolate;
+    }
+    /* couleur des icones aux survolement */
+    .tete:hover{
+        background-color:rgba(108, 161, 28, 0.897);
+    }
+    #lo:hover{
+        color: aliceblue;
+    }
+    .menu_hamburger{
+        width:30px;
+        margin-left: 1200%;
+    }
+    
+    .button img{
+        width: 20%;    
+    }
+    header{
+        height: 70px;
+        display: flex;
+        align-items: center;
+        gap: 25%;
+    }
+}
+/* buton de google pour les tablettes et telephone */
+@media(max-width:900px){
+    .button img{
+        width: 35%;    
+    }
+}
+.button{
+    display: flex;
+    justify-content: center;
+}
+#image img{
+    margin-top: 0px;
+    background-size: cover;
+    width: 100%;
+}
+/* fin entete de la page */
+        /*SIGERIS SARL*/
+h1:first-child {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.p{
+    text-align: center;  
+}
+section{
+    margin-bottom: 70px;
+}
+/*la section text_image pour laptop*/
+@media(min-width:900px){
+    #text_image{
+        display: grid;
+        grid-template-columns: 2fr 1fr ;
+        margin: 0 30px;
+    }
+    .bulle{
+        position: absolute;
+        width: 40px;
+    }
+    .image img{
+        width:60%;
+        margin-left: 3%;;
+    }
+    .text{
+        margin-top: 10%;
+    }
+    .image2 img{
+        width:500px;
+        padding-left: 0%;
+    }
+    .text2{
+        margin-top: 100px;
+        margin-left: 5%;
+    }
+    .text2>h2{
+        text-align: left;
+        margin-left: 0;
+        margin-top: 0px;
+        margin-bottom: 0;
+    }
+    #text_image2{
+        display: grid;
+        grid-template-columns: 85% 15% ;
+        margin-top: 200px;
+    } 
+}
+/* la section text_image pour tablette */
+@media(min-width:500px) and (max-width:900px){
+    #text_image{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .bulle{
+        position: absolute;
+        width: 40px;
+    }
+    .image img {
+        width:90%;
+        padding-left: 3%;
+        margin-bottom: 5%;
+    }
+    #text_image [class="text"]{
+        width: 100%;
+        display: block;
+        height: auto;
+        padding: 25px;
+        text-align: justify;
+        margin: 0 3%;
+        margin-bottom: 70px;
+    }
+    #text_image2{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #text_image [class="text2"]{
+        width: 84%;
+        display: block;
+        height: auto;
+        padding: 25px;
+        text-align: justify;
+        margin: 0 3%;
+        margin-bottom: 20px;
+    }
+    .image2 .img2 {
+        width:90%;
+    }   
+}
+/* A propos de nous pour tablette */
+@media(min-width:500px) and (max-width:900px){
+    main{
+    background-color: rgba(240, 248, 255, 0.463);
+    }
+    h1:first-child {
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: bolder;
+    }
+    .p{
+        text-align: center;  
+        margin-bottom: 100px;
+    }
+    #info{
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+    #info [class="text3"]{
+        width: 90%;
+        display: block;
+        height: auto;
+        padding-left: 0px;
+        text-align: justify;
+        margin: 0 5%;
+        margin-bottom: 60px;
+    }
+    .image3 img{
+        width: 50%;
+        margin-top: 10%;
+        margin-left: 20%;
+    }
+    .text3{
+        text-align: justify;
+        padding-right: 10%;
+    }
+    h2,h3{
+        text-align: left;
+    }
+}
+/* A propos de nous pour laptop */
+@media(min-width:900px){
+    main{
+    background-color: rgba(240, 248, 255, 0.463);
+    }
+    h1:first-child {
+        text-align: center;
+        margin-bottom: 30px;
+        font-weight: bolder;
+    }
+    #h2{
+        text-align: left;
+        margin: 0;
+    }
+    #info{
+        display: grid;
+        grid-template-columns: 1fr 1fr ;
+    }
+    #info [class="text3"]{
+        width: 90%;
+        display: block;
+        height: auto;
+        padding-left: 0px;
+        text-align: justify;
+        margin: 0 5%;
+        margin-bottom: 60px;
+    }
+    .image3 img{
+        width: 50%;
+        margin-top: 10%;
+        margin-left: 20%;
+    }
+    .text3{
+        text-align: justify;
+        padding-right: 10%;
+    }
+}
+/* Nos produit pour tablette */
+@media(min-width:500px) and (max-width:900px){
+    #produit [class="text4"]{
+        width: 90%;
+        margin: 40px 5%;
+    }
+    .logo_conteneur{
+        width: 85%;
+        padding-left: 20%;
+        padding-top: 0px;
+        padding-right: 2%;
+    }
+    .card{
+        background-color:rgb(239, 239, 234);
+        width: 80%;
+        text-align: justify;
+        padding:5%;
+        margin: 5%;
+        box-shadow: 5px 5px 5px;
+    }
+}
+/* nos produit pour laptop */
+@media(min-width:900px){
+    #produit [class="text4"]{
+        width: 40%;
+        margin: 40px 30%;
+    }
+    .logo_conteneur{
+        width: 90%;
+        padding-left: 10%;
+        padding-top: 0px;
+    }
+    .card{
+        width: 80%;
+        text-align: justify;
+        padding:5%;
+        margin: 5%;
+        box-shadow: 1px 1px 5px;
+        transition: 0.5s linear ;
+    }
+    .card:hover{
+        box-shadow: 5px 5px 5px;
+        transform: translateY(-10px);
+    }
+    #carte{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+    [class="text4"]>h1{
+        text-align: center;
+    }
+    [class="text4"]>p{
+        text-align: center;
+    }
+
+}
+/* configuratio pour les deux types sur .card */
+.card h3,h2{
+    text-align: center;
+    margin: 20px;
+}
+.card img{
+    width: 40%;
+    border:1 px solid gray;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 25%;
+    margin-top: 30px;
+}
+/* faute retrouver le css de la premiere image de playstore */
+.playstore{
+    border: 1px solid gray;
+    border-radius: 10px;  
+}
+.text5{
+    height: 100px;
+    width: 80%;
+    margin: 0 10%;
+}
+/* services pour les tablettes */
+@media(min-width:500px) and (max-width:900px){
+    .card1{
+        background-color:rgba(249, 249, 230, 0.479);
+        width: 80%;
+        text-align: justify;
+        padding:5%;
+        padding-bottom: 5%;
+        margin: 5%;
+        box-shadow: 5px 5px 5px;
+    }
+    .img_service {
+        
+        position: relative;
+        margin: 0 20%;
+        width: 60%;
+    }
+    #animation{
+        height: 130px;
+        margin: 5%;
+        overflow: hidden;
+        margin-bottom: 150px;
+    }
+    #animation img {
+        width: 150px;
+        height: auto;
+        margin-right: 110px;
+    }
+    @keyframes defilement-infinite{
+        0%{
+            transform:translateX(0)
+        }
+        100%{
+            transform:translateX(-50%)
+        }
+    }
+    #ruban_animation{
+        display: flex;
+        width: 200%;
+        animation: defilement-infinite 15s linear infinite;
+    }
+}
+/* service pour les desktop */
+@media(min-width:900px){
+    .text5>h1{
+        text-align: center;
+    }
+    .text5{
+        width: 40%;
+        margin-left: 30%;
+    }
+    #service{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        margin-top: 50px;
+
+    }
+    .card1{
+        
+        width: 80%;
+        text-align: justify;
+        padding:5%;
+        padding-bottom: 5%;
+        margin: 5%;
+        box-shadow: 1px 1px 5px;
+        transition: 0.5s linear;
+    }
+    .card1:hover{
+        box-shadow: 5px 5px 5px;
+        transform: translateY(-10px);
+    }
+    .img_service {
+        
+        position: relative;
+        margin: 0 20%;
+        width: 60%;
+    }
+}
+/* nos partenaires pour laptop */
+@media(min-width:900px){
+    .partenaire{
+        width: 50%;
+        margin-left: 25%;
+    }
+    .partenaire p{
+        text-align: center;
+    }
+    .partenaire h1{
+        text-align: center;
+    }
+    #animation{
+        height: 130px;
+        margin: 5%;
+        overflow: hidden;
+        margin-bottom: 150px;
+        border: 1ps solid black;
+    }
+    #animation img {
+        width: 150px;
+        height: auto;
+        margin-right: 110px;
+    }
+    @keyframes defilement-infinite{
+        0%{
+            transform:translateX(0)
+        }
+        100%{
+            transform:translateX(-50%)
+        }
+    }
+    #ruban_animation{
+        display: flex;
+        width: 200%;
+        animation: defilement-infinite 15s linear infinite;
+    }
+}
+/* tout les p sont opaque */
+p{
+    color: rgba(128, 128, 128, 0.95);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1,h2,h3,h4{
+    font-weight: 900;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+/* contacter nous pour tablette */
+@media(min-width:500px) and (max-width:900px){
+    .contact{
+        width:90%;
+        margin: 0 5%;
+    }
+    .champ_form{
+        line-height: 2;
+    }
+    form{
+        width: 90%;
+        margin: 0 5%;
+    }
+    [type="text"],[type="email"]{
+        padding: 1.5%;
+        width: 80%;
+        opacity: 0.5;
+    }
+    textarea{
+        max-width: 80%;
+        min-width: 80%;
+        max-height: 100px;
+        min-height: 100px;
+        opacity: 0.4;
+        padding: 10px;
+    }
+    [type="submit"]{
+        background-color: aquamarine;
+        border: none;
+        border-radius: 10px;
+        width: 83%;
+        padding: 13px;
+    }
+    .pp{
+        margin:20px;
+    }
+    #pp{
+        padding: 5px 3%;
+    }
+}
+/* contacter nous pour laptop */
+@media(min-width:900px){
+    .contact{
+        width:50%;
+        margin: 0 25%;
+    }
+    #champ_form{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        width: 89%;
+    }
+    #form_pp{
+        display: grid;
+        grid-template-columns: repeat(2,2fr);
+    }
+    .champ_form{
+        line-height: 2;
+        gap: 20px;
+    }
+    form{
+        width: 90%;
+        margin: 0 5%;
+    }
+    [type="text"],[type="email"]{
+        padding: 1.5%;
+        width: 80%;
+        opacity: 0.5;
+    }
+    textarea{
+        max-width: 80%;
+        min-width: 80%;
+        max-height: 100px;
+        min-height: 100px;
+        opacity: 0.4;
+        padding: 10px;
+    }
+    [type="submit"]{
+        background-color: aquamarine;
+        border: none;
+        border-radius: 10px;
+        width: 80%;
+        padding: 13px;
+    }
+    .pp{
+        margin:20px;
+    }
+    #pp{
+        padding: 5px 3%;
+    }
+}
+/* section footer pour tablette */
+@media(min-width:500px) and (max-width:900px){
+    .pied img{
+        width: 120px;
+    }
+    footer{
+        background-color: rgb(49, 45, 61);
+    }
+    .pied1>h2{
+        font-weight: bold;
+        text-align: center;
+        color: beige;
+    }
+    .pied1>p:not(:last-child){
+        text-align: center;
+        padding-bottom: 20px;
+        font-weight: bold;
+        color: beige;
+        opacity: 0.6;
+    }
+    .pied1>p:last-child{
+        text-align: center;
+        font-weight: bold;
+        color: beige;
+        opacity: 0.6;
+    }
+    address{
+        background-color: rgba(42, 38, 51, 0.708);
+        color: beige;
+        opacity: 0.6;
+        text-align: center;
+        padding: 20px 0;
+    }
+}
+/* La section footer pour desktop */
+@media(min-width:900px){
+    footer{
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr ;
+        padding: 20px;
+        padding-bottom: 0;
+        
+    }
+    .pied img{
+        width: 120px;
+    }
+    .bas_image{
+        margin-top: 20px;
+        margin-left: 23px;
+        text-align: left;
+        font-weight: bold;
+        color: beige;
+        opacity: 0.6;
+        line-height: 2;
+    }
+    footer{
+        background-color: rgb(49, 45, 61);
+    }
+    .pied1>h2{
+        font-weight: bold;
+        text-align: center;
+        color: beige;
+    }
+    .pied1>p:not(:last-child){
+        text-align: center;
+        padding-bottom: 20px;
+        font-weight: bold;
+        color: beige;
+        opacity: 0.6;
+    }
+    .pied1>p:last-child{
+        text-align: center;
+        font-weight: bold;
+        color: beige;
+        opacity: 0.6;
+    }
+    #address{
+        position: absolute;
+        margin-top: 230px;
+        background-color: rgba(42, 38, 51, 0.708);
+        color: beige;
+        opacity: 0.6;
+        text-align: center;
+        padding: 10px 0;
+        width: 98%;
+    }
+}
