@@ -5,7 +5,9 @@ A responsive front-end reproduction of the **Sigeris SARL** showcase website, bu
 > **Note:** This project was created for educational purposes as part of a 1st-year Web Programming assignment. All branding and content belong to their respective owner (Sigeris SARL).
 
 ## Live Demo
-- [View live site](https://TON-NOM-UTILISATEUR.github.io/NOM-DU-DEPOT/) *(replace with your GitHub Pages link once enabled)*
+- ## Live Demo
+- [View live site](https://matchimvanel-gif.github.io/Replique_SIGERIS_SARL/)
+
 
 ## Built With
 - HTML5
